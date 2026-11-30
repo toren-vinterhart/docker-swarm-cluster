@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Vagrant
+.vagrant/
+*.box
+
+# Ansible
+*.retry
+
+# Secrets
+.env
+*.pem
+*.key
+vault-password.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
